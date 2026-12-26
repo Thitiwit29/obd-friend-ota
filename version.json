@@ -1,6 +1,6 @@
 {
   "firmware": {
-    "version": "1.0.1",
+    "version": "2.2.5",
     "url": "https://github.com/Thitiwit29/obd-friend-ota/releases/download/v1.0.1/xiaozhi.bin",
     "force": 0
   }
